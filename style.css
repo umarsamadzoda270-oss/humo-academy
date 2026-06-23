@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+body{
+     font-family: "Poppins", sans-serif
+     
+}
+body{
+  
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background:url(https://content.timeweb.com/assets/96907c53-97a8-432a-b3e0-103006a99bfa?width=3080&height=1600)no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    
+}
+.header_link {
+    display: flex;
+    gap: 60px;
+}
+.header_link a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 1em;
+    position: relative;
+    font-weight: 500;
+    margin-left: 40px;
+    margin-top: 8px;
+}
+.header_link a::after{
+    content: '';
+    position: absolute;
+    left:0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 5px;
+    transform-origin: right;
+    transform:scaleX(0);
+    transition: transform .5s;;
+
+}
+.header_link :hover::after{
+    transform-origin: left ;
+     transform:scaleX(1 );
+}
+.header_logo h3{
+    font-size: 25px;
+    color: #fff;
+}
+.btn{
+    padding: 0px 30px;
+   border: none;
+   border-radius: 5px;
+   border: 2px solid #fff;
+    cursor: pointer;
+   transition: .5px;
+   background: transparent;
+    font-weight: 500;
+    color: #fff;
+}
+.btn:hover{
+    background: #fff;
+    color: #162938;
+}
+.wrapper{
+    margin-left: 450px;
+    margin-top: 40px;
+    position: relative;
+    width: 400px;
+    height: 380px;
+    background: transparent;
+    border: 2px solid rgba(255,255,255, .5);
+    border-radius: 20px;
+    backdrop-filter:blur(15px);
+    box-shadow: 0 0 30px rgba(0,0,0,.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.wrapper .form-box {
+    width: 100%;
+    padding: 40px;
+}
+.wrapper .icon-close{
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 45px;
+    height: 45px;
+    background-color: #162938;
+    font-size: 20px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom-left-radius: 20px;
+    cursor: pointer;
+    z-index: 1;
+}
+.form-box h2{
+    font-size: 2em;
+    color: #162938;
+    text-align: center;
+}
+.input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    border-bottom: 2px solid #162938;
+    margin: 30px 0;
+}
+.input-box label{
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    transform: translateY(-50%);
+    font-size: 1em;
+    color: #162938;
+    font-weight: 500;
+    pointer-events: none;
+    transition: .5s;
+}
+
+.input-box input:focus~label,
+.input-box input:valid~label{
+    top: -5px;
+}
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    color: #162938;
+    font-weight: 600;
+    padding: 0 35px 0 5px;
+}
+.input-box .icon{
+    position: absolute;
+    right: 8px;
+    font-size: 1.2em;
+    color: #162938;
+    line-height: 57px;
+
+}
+
+.remember-forgot{
+    font-size: .9em;
+    color: #162938;
+    font-weight: 500;
+    margin: -15px 0 15px;
+    display: flex;
+    justify-content: space-between;
+}
+.remember-forgot label input{
+    accent-color: #162938;
+    margin-right: 3px;
+    
+}
+.remember-forgot a{
+    color: silver;
+    text-decoration: none;
+
+}
+.remember-forgot a:hover{
+    text-decoration: underline;
+}
+#btn_forgot{
+    width: 100%;
+    height: 45px;
+    background-color: #162938;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    color: #fff;
+    font-weight: 500;
+}
+.login_register{
+    font-size: 15px;
+    color: silver;
+    text-align: center;
+    font-weight: 500;
+    margin: 25px 0 10px;
+    
+}
+.login_register p a{
+    text-decoration: none;
+    color: silver;
+    font-weight: 500;
+    
+}
+.login_register a:hover{
+    text-decoration: underline;
+}
+#error{
+    color: red;
+}
